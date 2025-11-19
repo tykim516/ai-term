@@ -1,2 +1,1 @@
-# ai-term
-# ai-term
+# An AI-integrated terminal
